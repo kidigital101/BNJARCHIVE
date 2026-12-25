@@ -1,4 +1,4 @@
-1.) delete banned;
+1.) delete banned
 2.) delete chainstate folder
 3.) delete blocks folder
 4.) download BNJCoin-20.0.04.zip
